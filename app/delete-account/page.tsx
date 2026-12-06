@@ -9,7 +9,8 @@ const CONTENT = [
     title: "Delete your Go D account",
     steps: [
       "Open the Go D app you use: Rider or Driver.",
-      "Go to Account (Rider) or Profile (Driver) and choose Delete account. Drivers who are still signing up will find it in the menu at the top of the screen.",
+      "Riders: go to Account, tap your name, then choose Delete My Account. Drivers: go to Profile and choose Delete My Account. Drivers who are still signing up will find it in the menu at the top of the screen.",
+      "Choose why you are leaving, then tap Delete My Account and confirm.",
       "Enter the code we send to your phone.",
     ],
     fallback: "No longer have the app? Email us from the address on your account, with your phone number:",
@@ -19,7 +20,7 @@ const CONTENT = [
       "Drivers: phone number, email, bank details and cards at once. Documents, name and vehicle within 90 days, or at once if you were not yet approved.",
     ],
     keptTitle: "What is kept",
-    kept: "Trip and payment records, for the six years Saudi tax rules require, together with ratings, messages, support requests and safety reports, without your name, phone number or email.",
+    kept: "Trip and payment records, for the six years Saudi tax rules require, together with ratings, messages, support requests, safety reports and the reason you gave for leaving, without your name, phone number or email. If a driver was not yet approved, only the type of reason is recorded.",
   },
   {
     lang: "ar",
@@ -27,7 +28,8 @@ const CONTENT = [
     title: "حذف حسابك في Go D",
     steps: [
       "افتح تطبيق Go D الذي تستخدمه: الراكب أو السائق.",
-      "انتقل إلى الحساب (الراكب) أو الملف الشخصي (السائق) واختر حذف الحساب. يجده السائق الذي لم يكمل التسجيل في القائمة أعلى الشاشة.",
+      "الراكب: انتقل إلى الحساب، واضغط على اسمك، ثم اختر حذف حسابي. السائق: انتقل إلى الملف الشخصي واختر حذف حسابي. يجده السائق الذي لم يكمل التسجيل في القائمة أعلى الشاشة.",
+      "اختر سبب المغادرة، ثم اضغط على حذف حسابي وأكّد ذلك.",
       "أدخل الرمز الذي نرسله إلى جوالك.",
     ],
     fallback: "لم يعد التطبيق لديك؟ راسلنا من بريدك المسجل في الحساب واذكر رقم جوالك:",
@@ -37,7 +39,7 @@ const CONTENT = [
       "السائقون: رقم الجوال والبريد الإلكتروني وبيانات البنك والبطاقات فورًا. والمستندات والاسم والمركبة خلال 90 يومًا، أو فورًا إذا لم تتم الموافقة عليك بعد.",
     ],
     keptTitle: "ما الذي نحتفظ به",
-    kept: "سجلات الرحلات والمدفوعات لمدة ست سنوات وفق أنظمة الضرائب السعودية، مع التقييمات والرسائل وطلبات الدعم وبلاغات السلامة، دون اسمك أو رقم جوالك أو بريدك الإلكتروني.",
+    kept: "سجلات الرحلات والمدفوعات لمدة ست سنوات وفق أنظمة الضرائب السعودية، مع التقييمات والرسائل وطلبات الدعم وبلاغات السلامة وسبب المغادرة الذي ذكرته، دون اسمك أو رقم جوالك أو بريدك الإلكتروني. وإذا لم تتم الموافقة على السائق بعد، فيُسجَّل نوع السبب فقط.",
   },
 ] as const;
 
